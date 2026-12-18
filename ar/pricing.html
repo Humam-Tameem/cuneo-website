@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الأسعار · كونيو</title>
-<meta name="description" content="كونيو شركة حلول ذكاء اصطناعي وتحوّل رقمي في بغداد: مساعدات ذكية، تعلّم آلي، بيانات، أتمتة وربط أنظمة، بالعربي والإنكليزي.">
+<meta name="description" content="كونيو شركة عراقية للذكاء الاصطناعي والتحوّل الرقمي: مساعدات ذكية، تعلّم آلي، تحليل بيانات، أتمتة، وربط أنظمة، بالعربي والإنكليزي.">
 <meta property="og:title" content="الأسعار · كونيو">
-<meta property="og:description" content="كونيو شركة حلول ذكاء اصطناعي وتحوّل رقمي في بغداد: مساعدات ذكية، تعلّم آلي، بيانات، أتمتة وربط أنظمة، بالعربي والإنكليزي.">
+<meta property="og:description" content="كونيو شركة عراقية للذكاء الاصطناعي والتحوّل الرقمي: مساعدات ذكية، تعلّم آلي، تحليل بيانات، أتمتة، وربط أنظمة، بالعربي والإنكليزي.">
 <meta property="og:image" content="../og-image.png">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
@@ -38,14 +38,14 @@ html[dir=rtl] .marquee{animation-name:mqr}
 <section style="padding: 28px 20px 72px; display: flex; flex-direction: column; gap: 56px">
 <div style="display: flex; justify-content: space-between; gap: 20px; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.4">
 <span>/ الأسعار /</span>
-<span style="text-align: left">إعداد مرة واحدة.<br>ثم اشتراك شهري.</span>
+<span style="text-align: left">إعداد لمرة واحدة.<br>ثم اشتراك شهري.</span>
 </div>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
 <h1 style="margin: 0; font-weight: 500; font-size: clamp(52px, 7.4vw, 112px); line-height: 0.94; letter-spacing: -0.045em">
-<span class="w"><span style="animation-delay: 0.05s">ابدأ</span></span> <span class="w"><span style="animation-delay: 0.12s">صغيراً.</span></span><br>
-<span class="w"><span style="animation-delay: 0.19s">وتوسّع</span></span> <span class="w"><span style="animation-delay: 0.26s">حين</span></span> <span class="w"><span style="animation-delay: 0.33s">تنجح.</span></span>
+<span class="w"><span style="animation-delay: 0.05s">ابدأ</span></span> <span class="w"><span style="animation-delay: 0.12s">بخطوة،</span></span><br>
+<span class="w"><span style="animation-delay: 0.19s">وتوسّع</span></span> <span class="w"><span style="animation-delay: 0.26s">حين</span></span> <span class="w"><span style="animation-delay: 0.33s">تقتنع.</span></span>
 </h1>
-<p style="margin: 0; flex: 0 1 420px; font-size: 19px; line-height: 1.5">رسوم إعداد لمرة واحدة لبناء المساعد، ثم اشتراك شهري يشمل الاستضافة واستخدام الذكاء الاصطناعي والدعم.</p>
+<p style="margin: 0; flex: 0 1 420px; font-size: 19px; line-height: 1.5">تدفع مرة واحدة لبناء الحل، ثم اشتراكاً شهرياً يغطي الاستضافة وتشغيل الذكاء الاصطناعي والدعم الفني.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); border-top: 1px solid #0E0E0E; border-left: 1px solid #0E0E0E">
 <sc-for list="{{plans}}" as="p" hint-placeholder-count="3">
@@ -68,8 +68,8 @@ html[dir=rtl] .marquee{animation-name:mqr}
 
 <section style="border-top: 1px solid #0E0E0E; padding: 56px 20px 88px; display: flex; flex-wrap: wrap; gap: 40px">
 <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px">/ أسئلة /</span>
-<h2 style="margin: 0; font-weight: 500; font-size: clamp(36px, 4vw, 56px); line-height: 1; letter-spacing: -0.04em">أسئلة متكررة.</h2>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px">/ أسئلة شائعة /</span>
+<h2 style="margin: 0; font-weight: 500; font-size: clamp(36px, 4vw, 56px); line-height: 1; letter-spacing: -0.04em">يسألنا عنها الكثيرون.</h2>
 </div>
 <div style="flex: 2 1 640px; min-width: 0; border-top: 1px solid #0E0E0E">
 <sc-for list="{{faqs}}" as="f" hint-placeholder-count="5">
@@ -93,16 +93,16 @@ class Component extends DCLogic {
     const light = { bg: 'transparent', fg: '#0E0E0E', line: '#0E0E0E', btnBg: 'transparent', btnFg: '#0E0E0E', btnLine: '#0E0E0E' };
     return {
       plans: [
-        { ...light, n: '01', tag: 'ابدأ من هنا', name: 'تجريبي', d: 'أثبت القيمة على مهمة واحدة قبل التطبيق الكامل.', price: '[السعر]', sub: 'لمرة واحدة', items: ['خدمة واحدة، مصدر بيانات واحد', 'نموذج أولي عامل على عيّنة من بياناتك', 'اجتماع لمراجعة النتائج'], cta: 'ابدأ مشروعاً تجريبياً' },
-        { n: '02', tag: 'الأكثر طلباً', name: 'الأعمال', bg: '#0E0E0E', fg: '#EDEDEB', line: '#3A3A3A', btnBg: '#EDEDEB', btnFg: '#0E0E0E', btnLine: '#EDEDEB', d: 'مساعد متكامل مرتبط بقنواتك وأنظمتك.', price: '[السعر] + [السعر] شهرياً', sub: 'إعداد + شهري', items: ['ربط مع واتساب أو البريد أو الموقع أو قاعدة البيانات', 'الاستضافة واستخدام الذكاء الاصطناعي والمراقبة', 'تحسينات شهرية', 'دعم بالعربي والإنكليزي'], cta: 'احجز مكالمة مجانية' },
-        { ...light, n: '03', tag: 'بيانات خاصة', name: 'على خوادمك', d: 'للبيانات الحساسة التي يجب أن تبقى داخل مؤسستك.', price: '[عرض سعر خاص]', sub: 'حسب نطاق العمل', items: ['يُثبَّت على خادمك الخاص', 'نماذج ذكاء اصطناعي مفتوحة المصدر', 'لا تخرج أي بيانات من شبكتك', 'تدريب الموظفين'], cta: 'تحدّث معنا' }
+        { ...light, n: '01', tag: 'ابدأ من هنا', name: 'تجربة أولى', d: 'تأكّد من الفائدة على مهمة واحدة قبل أن توسّع.', price: '[السعر]', sub: 'لمرة واحدة', items: ['حل واحد على مصدر بيانات واحد', 'نسخة تجريبية تعمل على بياناتك', 'جلسة لمراجعة النتائج معاً'], cta: 'ابدأ بالتجربة' },
+        { n: '02', tag: 'الأكثر طلباً', name: 'الأعمال', bg: '#0E0E0E', fg: '#EDEDEB', line: '#3A3A3A', btnBg: '#EDEDEB', btnFg: '#0E0E0E', btnLine: '#EDEDEB', d: 'حل متكامل مربوط بقنوات تواصلك وأنظمتك.', price: '[السعر] + [السعر] شهرياً', sub: 'إعداد + اشتراك شهري', items: ['ربط مع واتساب أو البريد أو موقعك أو قاعدة بياناتك', 'الاستضافة وتشغيل الذكاء الاصطناعي والمراقبة', 'تحسينات كل شهر', 'دعم فني بالعربي والإنكليزي'], cta: 'احجز استشارة مجانية' },
+        { ...light, n: '03', tag: 'لبياناتك الحساسة', name: 'داخل شركتك', d: 'لمن لا تخرج بياناته من باب الشركة.', price: '[عرض سعر خاص]', sub: 'حسب حجم المشروع', items: ['يُنصَّب على خوادمك', 'نماذج ذكاء اصطناعي مفتوحة المصدر', 'بياناتك لا تغادر شبكتك', 'تدريب فريقك'], cta: 'تواصل معنا' }
       ],
       faqs: [
-        { q: 'هل بياناتي آمنة؟', a: 'تبقى بياناتك في حسابك أو على خادمك الخاص. وللبيانات الحساسة، يستخدم خيار التثبيت المحلي نماذج مفتوحة المصدر فلا يخرج شيء من مؤسستك.' },
-        { q: 'هل يفهم اللهجة العراقية؟', a: 'نعم. يعمل بالعربي والإنكليزي، ويفهم اللهجة العراقية في محادثات الزبائن. وقبل الإطلاق نختبره على رسائل حقيقية من عملك.' },
-        { q: 'ما نماذج الذكاء الاصطناعي التي تستخدمونها؟', a: 'Claude وGPT وGemini أو نماذج مفتوحة المصدر مثل Llama وQwen، نختارها لكل مهمة حسب الدقة والتكلفة والخصوصية.' },
-        { q: 'كم يستغرق حتى يعمل؟', a: 'يستغرق المشروع التجريبي عادةً [عدد الأسابيع]. أما التطبيق الكامل فيعتمد على عدد الأنظمة التي يجب ربطها.' },
-        { q: 'ماذا علي أن أوفّر؟', a: 'عيّنة من المستندات أو البيانات، وصلاحية الوصول للأنظمة المطلوب ربطها، وشخص واحد من طرفكم يجيب على الأسئلة.' }
+        { q: 'هل بياناتي في أمان؟', a: 'بياناتك تبقى في حسابك أو على خوادمك. وإن كانت حساسة، نشغّل الحل بالكامل داخل شركتك بنماذج مفتوحة المصدر، فلا يخرج منها شيء.' },
+        { q: 'هل يفهم اللهجة العراقية؟', a: 'نعم، يفهم العربية الفصحى واللهجة العراقية والإنكليزية. وقبل الإطلاق نختبره على رسائل حقيقية من زبائنك.' },
+        { q: 'أي نماذج ذكاء اصطناعي تستخدمون؟', a: 'نستخدم Claude وGPT وGemini، أو نماذج مفتوحة المصدر مثل Llama وQwen، ونختار لكل مهمة الأنسب من حيث الدقة والكلفة والخصوصية.' },
+        { q: 'متى يصبح الحل جاهزاً؟', a: 'التجربة الأولى تأخذ عادةً [عدد الأسابيع]، أما التطبيق الكامل فمدّته تعتمد على عدد الأنظمة التي سنربطها.' },
+        { q: 'ماذا تحتاجون مني؟', a: 'نماذج من مستنداتك أو بياناتك، وصلاحية الوصول إلى الأنظمة المطلوب ربطها، وشخص من طرفكم نرجع له عند الحاجة.' }
       ]
     };
   }
@@ -116,14 +116,14 @@ class Component extends DCLogic {
 <svg width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><path fill="#0E0E0E" fill-rule="evenodd" d="M3,3 H45 V45 H3 Z M9,10.2 L16,13.1 L39,13.1 L39,16.9 L16,16.9 L9,19.8 Z M15,19.2 L22,22.1 L39,22.1 L39,25.9 L22,25.9 L15,28.8 Z M9,28.2 L16,31.1 L30,31.1 L30,34.9 L16,34.9 L9,37.8 Z"/></svg>
 <span style="font-weight: 800; font-size: 19px; letter-spacing: -0.02em; text-transform: uppercase">Cuneo</span>
 </a>
-<span style="font-size: 12px; line-height: 1.3; color: #0E0E0E">ذكاء اصطناعي يعمل<br>بالعربي والإنكليزي.</span>
+<span style="font-size: 12px; line-height: 1.3; color: #0E0E0E">ذكاء اصطناعي<br>يتحدث لغتك.</span>
 </div>
 <nav style="display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center">
 <sc-for list="{{links}}" as="l" hint-placeholder-count="5">
 <a href="{{l.href}}" style="font-size: 13px; text-transform: uppercase; letter-spacing: 0.02em; text-decoration: {{l.deco}}; text-underline-offset: 5px; color: {{l.color}}; padding: 8px 0">{{l.label}}</a>
 </sc-for>
 <a href="../pricing.html" lang="en" style="font-size: 13px; text-decoration: none; color: #0E0E0E; padding: 8px 0; font-weight: 600">English</a>
-<a href="contact.html" style="font-size: 13px; text-transform: uppercase; letter-spacing: 0.02em; text-decoration: none; color: #0E0E0E; border: 1px solid #0E0E0E; padding: 9px 14px">احجز مكالمة</a>
+<a href="contact.html" style="font-size: 13px; text-transform: uppercase; letter-spacing: 0.02em; text-decoration: none; color: #0E0E0E; border: 1px solid #0E0E0E; padding: 9px 14px">احجز موعداً</a>
 </nav>
 </div>
 </header>
@@ -135,7 +135,7 @@ class Component extends DCLogic {
     const group = ['docs', 'support', 'tender', 'data'].includes(active) ? 'solutions' : active;
     const items = [
       ['home', 'الرئيسية', 'index.html'],
-      ['services', 'ماذا نقدّم', 'index.html#what-we-do'],
+      ['services', 'خدماتنا', 'index.html#what-we-do'],
       ['solutions', 'الحلول', 'index.html#solutions'],
       ['pricing', 'الأسعار', 'pricing.html'],
       ['contact', 'تواصل معنا', 'contact.html']
