@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuneo · AI solutions built for how Iraq works</title>
+<meta name="description" content="Cuneo is an AI and digital solutions company in Baghdad, Iraq: AI assistants, machine learning, data, automation and integration, in Arabic and English.">
+<meta property="og:title" content="Cuneo · AI solutions built for how Iraq works">
+<meta property="og:description" content="Cuneo is an AI and digital solutions company in Baghdad, Iraq: AI assistants, machine learning, data, automation and integration, in Arabic and English.">
+<meta property="og:image" content="og-image.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;family=Noto+Sans+Arabic:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#EDEDEB}
+a{color:#0E0E0E}a:hover{color:#555}
+.grain{background-color:#EDEDEB;background-image:radial-gradient(rgba(0,0,0,.05) 1px,transparent 1.3px);background-size:4px 4px}
+.btn{display:inline-block;background:#0E0E0E;color:#EDEDEB;text-decoration:none;font:500 14px/1 'Inter Tight',sans-serif;text-transform:uppercase;letter-spacing:.03em;padding:17px 24px;transition:background .2s}
+.btn:hover{background:#3A3A3A;color:#EDEDEB}
+.cap{transition:background .25s,color .25s}.cap:hover{background:#0E0E0E;color:#EDEDEB}.cap:hover .muted{color:#B5B5B0}
+.row{text-decoration:none;color:#0E0E0E;transition:background .25s,color .25s}
+.row:hover{background:#0E0E0E;color:#EDEDEB}.row:hover .muted{color:#B5B5B0}
+.w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}.w>span{display:inline-block;animation:up 1s cubic-bezier(.2,.75,.15,1) backwards}
+@keyframes up{from{transform:translateY(110%)}}
+.marquee{display:flex;width:max-content;animation:mq 42s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+.dot{animation:blink 1.6s ease-in-out infinite}@keyframes blink{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.w>span,.marquee,.dot{animation:none}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="t-Page">
+<div class="grain" style="color: #0E0E0E; font-family: 'Inter Tight', Inter, 'Noto Sans Arabic', system-ui, sans-serif">
+<dc-import name="Nav" active="home" hint-size="100%,66px"></dc-import>
+
+<!-- HERO -->
+<section style="min-height: 760px; box-sizing: border-box; padding: 28px 20px 36px; display: flex; flex-direction: column; justify-content: space-between; gap: 56px">
+<div style="display: flex; justify-content: space-between; gap: 20px; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.4">
+<span>/ AI &amp; digital solutions<br>Baghdad, Iraq./</span>
+<span style="text-align: right">Arabic · English<br>Cloud or on-premise</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 28px 24px; border-top: 1px solid #0E0E0E; border-bottom: 1px solid #0E0E0E; padding: 22px 0">
+<sc-for list="{{pillars}}" as="p" hint-placeholder-count="4">
+<a href="#what-we-do" style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 10px; max-width: 300px; text-decoration: none; color: #0E0E0E">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5E5E5A">{{p.n}}</span>
+<span style="font-size: 22px; font-weight: 600; text-transform: uppercase; letter-spacing: -0.01em">{{p.t}}</span>
+<span style="font-size: 14px; line-height: 1.45; color: #4A4A47">{{p.d}}</span>
+</a>
+</sc-for>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 40px">
+<div style="flex: 1 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<h1 style="margin: 0; font-weight: 500; font-size: clamp(52px, 7.4vw, 112px); line-height: 0.94; letter-spacing: -0.045em">
+<span class="w"><span style="animation-delay: .05s">AI</span></span> <span class="w"><span style="animation-delay: .12s">solutions</span></span><br>
+<span class="w"><span style="animation-delay: .19s">built</span></span> <span class="w"><span style="animation-delay: .26s">for</span></span> <span class="w"><span style="animation-delay: .33s">how</span></span><br>
+<span class="w"><span style="animation-delay: .40s">Iraq</span></span> <span class="w"><span style="animation-delay: .47s">works.</span></span>
+</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
+<a href="#what-we-do" class="btn">What we do</a>
+<span style="font-size: 15px; line-height: 1.5; max-width: 420px; color: #3A3A37">Cuneo designs, builds and runs AI for businesses: assistants, machine learning, automation and the software that connects them to your systems.</span>
+</div>
+</div>
+<div style="flex: 0 1 340px; min-width: 0; background: #0E0E0E; color: #EDEDEB; padding: 18px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #B5B5B0; padding-bottom: 10px; border-bottom: 1px solid #2E2E2E">
+<span>CUNEO ASSISTANT</span><span style="display: flex; gap: 6px; align-items: center"><span class="dot" style="width: 7px; height: 7px; border-radius: 50%; background: #7BE39A"></span>LIVE</span>
+</div>
+<div dir="rtl" style="align-self: flex-end; max-width: 86%; background: #EDEDEB; color: #0E0E0E; padding: 9px 12px; font-size: 14px; line-height: 1.6">شنو مدة الضمان بالعقد؟</div>
+<div dir="rtl" style="align-self: flex-start; max-width: 92%; border: 1px solid #3A3A3A; padding: 10px 12px; font-size: 14px; line-height: 1.7">مدة الضمان 24 شهراً من تاريخ الاستلام الأولي.<span dir="ltr" style="display: block; margin-top: 6px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #B5B5B0">SOURCE · CONTRACT, CL. 14.2</span></div>
+<div style="align-self: flex-end; max-width: 86%; background: #EDEDEB; color: #0E0E0E; padding: 9px 12px; font-size: 14px; line-height: 1.5">Which line had the most downtime?</div>
+<div style="align-self: flex-start; max-width: 92%; border: 1px solid #3A3A3A; padding: 10px 12px; font-size: 14px; line-height: 1.5">Line 2: 14 hours this month, mostly pump trips.<span style="display: block; margin-top: 6px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #B5B5B0">SOURCE · MAINTENANCE LOG</span></div>
+</div>
+</div>
+</section>
+
+<!-- MARQUEE -->
+<div style="background: #0E0E0E; color: #EDEDEB; overflow: hidden; padding: 18px 0" aria-hidden="true">
+<div class="marquee">
+<sc-for list="{{ticker}}" as="t" hint-placeholder-count="12"><span style="font-size: 22px; font-weight: 500; text-transform: uppercase; letter-spacing: -0.01em; padding: 0 22px; white-space: nowrap">{{t}} <span style="color: #6E6E6A; padding-left: 22px">✕</span></span></sc-for>
+</div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" style="padding: 96px 20px 40px; display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start">
+<div style="flex: 0 1 260px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px">/ About Cuneo./</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.5; color: #4A4A47">Named after cuneiform, the first writing, invented in Mesopotamia for records and bookkeeping.</span>
+</div>
+<div style="flex: 1 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 40px">
+<p style="margin: 0; font-size: clamp(28px, 3vw, 44px); font-weight: 500; line-height: 1.15; letter-spacing: -0.03em">Cuneo is an AI and digital solutions company in Baghdad. We take the problems that slow your business down and solve them with AI, data and software, from the first idea to a system running every day.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 0 24px">
+<sc-for list="{{about}}" as="a" hint-placeholder-count="3">
+<div style="border-top: 1px solid #0E0E0E; padding-top: 14px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 17px; font-weight: 600; text-transform: uppercase; letter-spacing: -0.01em">{{a.t}}</span>
+<span style="font-size: 15px; line-height: 1.55; color: #3A3A37">{{a.d}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- WHAT WE DO -->
+<section id="what-we-do" style="padding: 72px 20px 80px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: flex-end">
+<h2 style="margin: 0; font-weight: 500; font-size: clamp(40px, 5vw, 72px); line-height: 0.98; letter-spacing: -0.04em">What we do.</h2>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; max-width: 300px; line-height: 1.5">/ Every project is built around your problem, not a fixed product./</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); border-top: 1px solid #0E0E0E; border-left: 1px solid #0E0E0E">
+<sc-for list="{{caps}}" as="c" hint-placeholder-count="6">
+<div class="cap" style="border-right: 1px solid #0E0E0E; border-bottom: 1px solid #0E0E0E; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
+<span class="muted" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #5E5E5A">{{c.n}}</span>
+<span style="font-size: 28px; font-weight: 500; letter-spacing: -0.025em; line-height: 1.1">{{c.t}}</span>
+<span class="muted" style="font-size: 15px; line-height: 1.55; color: #3A3A37">{{c.d}}</span>
+<span class="muted" style="margin-top: auto; font-family: 'JetBrains Mono', monospace; font-size: 11px; line-height: 1.6; color: #5E5E5A">{{c.e}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<!-- READY-MADE SOLUTIONS -->
+<section id="solutions" style="border-top: 1px solid #0E0E0E; padding: 72px 20px 80px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: flex-end">
+<h2 style="margin: 0; font-weight: 500; font-size: clamp(40px, 5vw, 72px); line-height: 0.98; letter-spacing: -0.04em">Ready-made<br>solutions.</h2>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; max-width: 300px; line-height: 1.5">/ Proven starting points we adapt to your business. Each one has a live demo./</span>
+</div>
+<div style="border-top: 1px solid #0E0E0E">
+<sc-for list="{{solutions}}" as="s" hint-placeholder-count="4">
+<a href="{{s.href}}" class="row" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; padding: 26px 14px; border-bottom: 1px solid #0E0E0E">
+<span class="muted" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #5E5E5A; width: 40px">{{s.n}}</span>
+<span style="flex: 1 1 380px; font-size: clamp(28px, 3.2vw, 46px); font-weight: 500; letter-spacing: -0.03em; line-height: 1.05">{{s.name}}</span>
+<span class="muted" style="flex: 1 1 320px; font-size: 16px; line-height: 1.5; color: #3A3A37">{{s.desc}}</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; white-space: nowrap">TRY DEMO →</span>
+</a>
+</sc-for>
+</div>
+<span style="font-size: 16px; color: #3A3A37">Need something else? <a href="contact.html">Tell us the problem</a> and we'll design a solution for it.</span>
+</section>
+
+<!-- HOW -->
+<section style="border-top: 1px solid #0E0E0E; padding: 56px 20px 96px; display: flex; flex-direction: column; gap: 32px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px">/ How we work./</span>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 0 24px">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+<div style="border-top: 1px solid #0E0E0E; padding: 18px 0 24px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 64px; font-weight: 500; letter-spacing: -0.05em; line-height: 1">{{s.n}}</span>
+<span style="font-size: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: -0.01em">{{s.t}}</span>
+<span style="font-size: 15px; line-height: 1.55; color: #3A3A37">{{s.d}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<!-- CTA -->
+<section style="background: #0E0E0E; color: #EDEDEB; padding: 96px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 40px">
+<h2 style="margin: 0; font-weight: 500; font-size: clamp(44px, 6.4vw, 96px); line-height: 0.95; letter-spacing: -0.045em; max-width: 1000px">Have a problem<br>AI could solve?</h2>
+<a href="contact.html" style="background: #EDEDEB; color: #0E0E0E; text-decoration: none; font-size: 14px; font-weight: 500; text-transform: uppercase; letter-spacing: .03em; padding: 18px 26px">Book a free call →</a>
+</section>
+
+<footer style="padding: 22px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 12px; font-family: 'JetBrains Mono', monospace">
+<span>Copyright © 2026 Cuneo.<br>All rights reserved.</span>
+<span style="text-align: right">/ Baghdad, Iraq /</span>
+</footer>
+</div>
+</template>
+<script type="text/x-dc" id="s-Page" data-props='{"$preview":{"width":1440,"height":3900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const words = ['AI assistants', 'Machine learning', 'Data & analytics', 'Automation', 'Software & integration', 'Industrial AI', 'Arabic & English'];
+    return {
+      pillars: [
+        { n: '01', t: 'AI assistants', d: 'Chat, documents and customer service.' },
+        { n: '02', t: 'Machine learning', d: 'Prediction, vision and detection.' },
+        { n: '03', t: 'Data & automation', d: 'Reports, dashboards and workflows.' },
+        { n: '04', t: 'Integration', d: 'Connected to the systems you run.' }
+      ],
+      ticker: words.concat(words),
+      about: [
+        { t: 'Solutions, not products', d: 'We start from your problem and build what fits, using proven AI tools and our own ready-made solutions.' },
+        { t: 'Who we work with', d: 'Companies in Iraq: contractors, factories, hospitals, retail and service businesses.' },
+        { t: 'Engineering roots', d: 'A background in industrial automation and control systems, so our AI connects to the systems you already run.' }
+      ],
+      caps: [
+        { n: '01', t: 'AI assistants & agents', d: 'Assistants that answer questions from your documents, serve customers on WhatsApp and your website, and carry out tasks.', e: 'RAG · CHATBOTS · WHATSAPP · AGENTS' },
+        { n: '02', t: 'Custom machine learning', d: 'Models trained on your data to predict, classify and detect, including computer vision from cameras.', e: 'PREDICTION · COMPUTER VISION · ANOMALY DETECTION' },
+        { n: '03', t: 'Data & analytics', d: 'Your scattered spreadsheets and databases turned into clean data, dashboards and reports people actually use.', e: 'DASHBOARDS · REPORTING · DATABASES' },
+        { n: '04', t: 'Automation & workflows', d: 'Repetitive office work handled automatically: reading documents, sorting emails, preparing reports and approvals.', e: 'DOCUMENT PROCESSING · EMAIL · WORKFLOWS' },
+        { n: '05', t: 'Software & integration', d: 'Web apps, APIs and connections that put AI inside your ERP, CRM, email and other business systems.', e: 'WEB APPS · APIS · ERP & CRM' },
+        { n: '06', t: 'Industrial AI', d: 'AI on top of SCADA, BMS and metering data, for alarms, energy use and maintenance planning.', e: 'SCADA · BMS · ENERGY · MAINTENANCE' }
+      ],
+      solutions: [
+        { n: '01', name: 'Chat with your documents', desc: 'Ask manuals, contracts and reports questions in Arabic or English, with the source page for every answer.', href: 'documents-ai.html' },
+        { n: '02', name: 'Customer support', desc: 'Answers customers on WhatsApp and your website from your catalogue and policies, and hands hard cases to staff.', href: 'customer-support.html' },
+        { n: '03', name: 'Tender analyzer', desc: 'Turns a long tender into scope, deadlines, required documents and risky clauses in minutes.', href: 'tender-analyzer.html' },
+        { n: '04', name: 'Data analysis', desc: 'Ask your Excel files or database questions in plain language and get charts and clear answers.', href: 'data-analysis.html' }
+      ],
+      steps: [
+        { n: '01', t: 'Discover', d: 'A free call to understand the problem and check that AI is the right answer.' },
+        { n: '02', t: 'Prototype', d: 'A working version on a sample of your own data, so you see results first.' },
+        { n: '03', t: 'Build', d: 'The full solution, connected to your systems, with logins and security.' },
+        { n: '04', t: 'Run & improve', d: 'We host, monitor and improve it every month.' }
+      ]
+    };
+  }
+}
+</script>
+<template id="t-Nav">
+<header style="background: #EDEDEB; border-bottom: 1px solid #CFCFCB; font-family: 'Inter Tight', Inter, system-ui, sans-serif; color: #0E0E0E">
+<div style="padding: 14px 20px; display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; justify-content: space-between">
+<div style="display: flex; gap: 40px; align-items: center">
+<a href="index.html" style="display: flex; gap: 10px; align-items: center; text-decoration: none; color: #0E0E0E">
+<svg width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><path fill="#0E0E0E" fill-rule="evenodd" d="M3,3 H45 V45 H3 Z M9,10.2 L16,13.1 L39,13.1 L39,16.9 L16,16.9 L9,19.8 Z M15,19.2 L22,22.1 L39,22.1 L39,25.9 L22,25.9 L15,28.8 Z M9,28.2 L16,31.1 L30,31.1 L30,34.9 L16,34.9 L9,37.8 Z"/></svg>
+<span style="font-weight: 800; font-size: 19px; letter-spacing: -0.02em; text-transform: uppercase">Cuneo</span>
+</a>
+<span style="font-size: 12px; line-height: 1.3; color: #0E0E0E">AI that works<br>in Arabic &amp; English.</span>
+</div>
+<nav style="display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center">
+<sc-for list="{{links}}" as="l" hint-placeholder-count="5">
+<a href="{{l.href}}" style="font-size: 13px; text-transform: uppercase; letter-spacing: 0.02em; text-decoration: {{l.deco}}; text-underline-offset: 5px; color: {{l.color}}; padding: 8px 0">{{l.label}}</a>
+</sc-for>
+<a href="contact.html" style="font-size: 13px; text-transform: uppercase; letter-spacing: 0.02em; text-decoration: none; color: #0E0E0E; border: 1px solid #0E0E0E; padding: 9px 14px">Book a call</a>
+</nav>
+</div>
+</header>
+</template>
+<script type="text/x-dc" id="s-Nav" data-props='{"active":{"editor":"enum","options":["home","docs","support","tender","data","pricing","contact"],"default":"home"},"$preview":{"width":1440,"height":66}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const active = this.props.active ?? 'home';
+    const group = ['docs', 'support', 'tender', 'data'].includes(active) ? 'solutions' : active;
+    const items = [
+      ['home', 'Home', 'index.html'],
+      ['services', 'What we do', 'index.html#what-we-do'],
+      ['solutions', 'Solutions', 'index.html#solutions'],
+      ['pricing', 'Pricing', 'pricing.html'],
+      ['contact', 'Contact', 'contact.html']
+    ];
+    return {
+      links: items.map(([id, label, href]) => ({ label, href, deco: id === group ? 'underline' : 'none', color: id === group ? '#0E0E0E' : '#4A4A4A' }))
+    };
+  }
+}
+</script>
+<script src="dc-lite.js"></script>
+</body>
+</html>
