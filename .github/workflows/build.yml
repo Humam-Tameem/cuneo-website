@@ -1,0 +1,67 @@
+name: Build site
+
+# Builds the React site on every push to the "react" branch and publishes
+# the static output to the "react-build" branch. GitHub Pages can serve that
+# branch directly (Settings > Pages > Branch: react-build, folder: / root).
+
+on:
+  push:
+    branches: [react]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install
+        shell: bash
+        run: npm install --no-audit --no-fund 2>&1 | tee install.log
+
+      - name: Build
+        shell: bash
+        run: npm run build 2>&1 | tee build.log
+
+      - name: Publish to react-build branch
+        shell: bash
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          touch dist/.nojekyll
+          cd dist
+          git init -q -b react-build
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Build from ${GITHUB_SHA::7}"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" react-build
+
+      - name: Save logs to ci-logs branch
+        if: always()
+        shell: bash
+        env:
+          TOKEN: ${{ github.token }}
+          STATUS: ${{ job.status }}
+        run: |
+          mkdir -p /tmp/ci
+          cp -f install.log build.log package-lock.json /tmp/ci/ 2>/dev/null || true
+          echo "${STATUS} ${GITHUB_SHA}" > /tmp/ci/status.txt
+          cd /tmp/ci
+          git init -q -b ci-logs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "CI ${STATUS} for ${GITHUB_SHA::7}"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ci-logs
