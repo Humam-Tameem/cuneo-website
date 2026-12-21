@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Humam Tameem</title>
+<script>
+  // GitHub Pages project site: send unknown paths back to the site root.
+  var parts = location.pathname.split("/").filter(Boolean);
+  var base = location.hostname.endsWith("github.io") && parts.length ? "/" + parts[0] + "/" : "/";
+  location.replace(base + "#/");
+</script></head>
+<body><a href="/">Humam Tameem</a></body></html>
