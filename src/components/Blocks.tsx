@@ -45,12 +45,12 @@ export function Faq({ items }: { items: { q: string; a: string }[] }) {
 }
 
 /** The closing band with the main action. */
-export function Close({ title, text }: { title: ReactNode; text?: string }) {
+export function Close({ title, text, long = false }: { title: ReactNode; text?: string; long?: boolean }) {
   const t = useContent();
   return (
     <section className="close">
       <div className="wrap close__inner">
-        <h2 className="close__title" data-reveal>
+        <h2 className={`close__title${long ? " close__title--long" : ""}`} data-reveal>
           {title}
         </h2>
         <div className="close__side" data-reveal>

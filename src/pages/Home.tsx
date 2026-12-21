@@ -33,13 +33,6 @@ export function Home() {
             </a>
           </div>
         </div>
-        <div className="wrap hero__foot" data-intro>
-          <ul className="hero__facts">
-            {h.hero.facts.map((f) => (
-              <li key={f}>{f}</li>
-            ))}
-          </ul>
-        </div>
       </section>
 
       <section id="demo" className="section">

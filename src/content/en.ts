@@ -60,7 +60,6 @@ export const en = {
       text: "I'm Humam Tameem, an engineer in Baghdad. I build AI that reads your documents, answers your customers and explains your data, in Arabic and English.",
       primary: "Message me on WhatsApp",
       secondary: "See it work",
-      facts: ["Arabic and English", "Cloud or your own server", "Based in Baghdad, working across Iraq"],
     },
     demo: {
       title: "Ask your documents a question.",

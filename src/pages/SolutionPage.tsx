@@ -93,7 +93,7 @@ export function SolutionPage({ id }: { id: SolutionId }) {
 
       <OtherSolutions current={id} />
 
-      <Close title={<Lines lines={p.close} />} />
+      <Close title={<Lines lines={p.close} />} long />
     </div>
   );
 }

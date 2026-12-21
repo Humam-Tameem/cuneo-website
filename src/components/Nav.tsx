@@ -74,7 +74,7 @@ export function Nav({ route }: { route: Route }) {
                 <path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
               </svg>
             </button>
-            <div id="solutions-menu" className="drop__panel" hidden={!solutionsOpen}>
+            <div id="solutions-menu" className="drop__panel" hidden={!solutionsOpen} onClick={() => setSolutionsOpen(false)}>
               {SOLUTION_IDS.map((id) => (
                 <a key={id} href={linkTo(lang, id)} aria-current={current(id)} className="drop__item">
                   <span className="drop__name">{t.solutionNames[id].name}</span>
@@ -114,7 +114,7 @@ export function Nav({ route }: { route: Route }) {
       </div>
 
     </header>
-    <div id="mobile-menu" className="mnav" hidden={!menuOpen}>
+    <div id="mobile-menu" className="mnav" hidden={!menuOpen} onClick={(e) => { if ((e.target as HTMLElement).closest("a")) setMenuOpen(false); }}>
       <div className="wrap mnav__inner">
         <p className="mnav__label">{t.nav.solutions}</p>
         {SOLUTION_IDS.map((id) => (

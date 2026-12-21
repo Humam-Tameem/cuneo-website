@@ -66,8 +66,8 @@ export function DocsDemo() {
                 <Thinking label={t.common.thinking} />
               </div>
             ) : (
-              <div className="bubble bubble--in" dir="auto" data-swap>
-                <p className="bubble__text">{item.a}</p>
+              <div className="bubble bubble--in" data-swap>
+                <p className="bubble__text" dir="auto">{item.a}</p>
                 <p className="source">
                   <span>{t.common.source}:</span> <span dir="auto">{item.src}</span>
                 </p>

@@ -13,8 +13,8 @@ export function Glimpse({ id }: { id: SolutionId }) {
       <Screen title={d.bar} className="screen--glimpse">
         <div className="chat">
           <div className="bubble bubble--out" dir="auto">{it.q}</div>
-          <div className="bubble bubble--in" dir="auto">
-            <p className="bubble__text">{it.a}</p>
+          <div className="bubble bubble--in">
+            <p className="bubble__text" dir="auto">{it.a}</p>
             <p className="source">
               <span>{t.common.source}:</span> <span dir="auto">{it.src}</span>
             </p>
