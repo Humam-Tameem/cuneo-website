@@ -57,7 +57,7 @@ export function HeroField() {
             <StructureFlowCollection
               variant="structure-flow"
               speed={still ? 0 : 0.55}
-              pointSize={0.09}
+              pointSize={0.075}
               opacity={0.7}
               maskStart={0.02}
               maskSolid={0.34}

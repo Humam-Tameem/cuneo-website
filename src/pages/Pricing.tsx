@@ -31,7 +31,6 @@ export function Pricing() {
           <div className="plans" data-reveal-group>
             {p.plans.map((plan) => (
               <article key={plan.name} className={`plan${plan.featured ? " plan--featured" : ""}`}>
-                <p className="plan__tag">{plan.tag}</p>
                 <h2 className="plan__name">{plan.name}</h2>
                 <p className="plan__text">{plan.text}</p>
                 <div className="plan__price">

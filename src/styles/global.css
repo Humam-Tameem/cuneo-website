@@ -360,9 +360,11 @@ main:focus { outline: none; }
 .hero-field {
   position: absolute;
   z-index: -1;
-  inset-inline: 30% -20%;
+  inset-inline: 36% -24%;
   bottom: -10%;
   height: 130%;
+  -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 96%);
+  mask-image: linear-gradient(to bottom, #000 70%, transparent 96%);
   pointer-events: none;
   /* The scene is drawn as white points on black. Inverted, it becomes ink on
      white, and multiplying the layer onto the paper removes the white. */
@@ -973,7 +975,6 @@ main:focus { outline: none; }
 }
 .plan:first-child { border-inline-start: 0; }
 .plan--featured { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-.plan__tag { margin: 0; font-size: 0.875rem; color: var(--muted); }
 .plan__name {
   margin: 0;
   font-size: clamp(1.8rem, 2.6vw, 2.4rem);
@@ -988,7 +989,6 @@ main:focus { outline: none; }
 .plan__sub { font-size: 0.875rem; color: var(--muted); }
 .plan .ticks { flex: 1; align-content: start; }
 .plan__cta { margin-top: 8px; }
-.plan--featured .plan__tag,
 .plan--featured .plan__sub { color: #c9c8c2; }
 .plan--featured .plan__text { color: #dad9d3; }
 .plan--featured .plan__price { border-color: #4a4942; }
@@ -997,10 +997,17 @@ main:focus { outline: none; }
 /* Contact */
 
 .contact {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   gap: clamp(32px, 5vw, 96px);
   padding-top: clamp(28px, 3vw, 44px);
+}
+.contact::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  inset-inline: var(--pad);
   border-top: 1px solid var(--ink);
 }
 .contact__info { display: grid; gap: 20px; align-content: start; }

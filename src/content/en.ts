@@ -72,7 +72,7 @@ export const en = {
       items: [
         { name: "AI assistants and agents", text: "Assistants that answer from your documents, serve customers on WhatsApp and your website, and carry out tasks.", eg: "Document chat (RAG), WhatsApp assistants, agents" },
         { name: "Custom machine learning", text: "Models trained on your own data to predict, classify and detect, including computer vision from cameras.", eg: "Prediction, computer vision, anomaly detection" },
-        { name: "Data and dashboards", text: "Scattered spreadsheets and databases turned into clean data, dashboards and reports people actually use.", eg: "Dashboards, reports, databases" },
+        { name: "Data and dashboards", text: "Scattered spreadsheets and databases turned into clean data, dashboards and reports your team uses.", eg: "Dashboards, reports, databases" },
         { name: "Office automation", text: "Repetitive work handled for you: reading documents, sorting email, preparing reports and approvals.", eg: "Document processing, email, workflows" },
         { name: "Software and integration", text: "Web apps and APIs that put AI inside your ERP, CRM, email and the other systems you run.", eg: "Web apps, APIs, ERP and CRM" },
         { name: "Industrial AI", text: "AI on top of SCADA, BMS and metering data, for alarms, energy use and maintenance planning.", eg: "SCADA, BMS, energy, maintenance" },
@@ -102,7 +102,7 @@ export const en = {
       },
     },
     about: {
-      title: "Two skills, one engineer.",
+      title: "About me.",
       text: "I'm Humam Tameem, an engineer in Baghdad with two specialties that rarely meet. I studied Information & Communication Engineering at the University of Baghdad, graduating first in my class, with research on machine learning. Since 2020 I've also worked in industrial automation, programming and commissioning Siemens control and building management systems on factory, hospital and pharmaceutical sites. I bring both to every project: AI built by someone who knows how real businesses and real systems run.",
       facts: [
         { k: "On site", v: "Siemens PLC, SCADA and BMS on real Iraqi sites, and the protocols behind them: BACnet, Modbus, OPC UA, PROFINET." },
@@ -138,7 +138,7 @@ export const en = {
     },
     close: {
       title: "Have a problem AI could solve?",
-      text: "Tell me which job takes your team the most time. I'll tell you honestly whether AI can help, and what it would take.",
+      text: "Tell me which job takes your team the most time. I'll tell you whether AI can help, and what it would take.",
       cta: "Message me on WhatsApp",
     },
   },
@@ -283,9 +283,9 @@ export const en = {
     title: ["Start small.", "Grow when it works."],
     text: "A one-time setup fee to build your assistant, then a monthly fee for hosting, AI usage and support.",
     plans: [
-      { tag: "Start here", name: "Pilot", text: "Prove the value on one task before a full rollout.", price: "[YOUR PRICE]", sub: "One-time", items: ["One solution, one data source", "Working prototype on your sample data", "Results review meeting"], cta: "Start a pilot", featured: false },
-      { tag: "Full setup", name: "Business", text: "A full assistant connected to your channels and systems.", price: "[YOUR PRICE] + [YOUR PRICE]/mo", sub: "Setup plus monthly", items: ["WhatsApp, email, website or database integration", "Hosting, AI usage and monitoring", "Monthly improvements", "Support in Arabic and English"], cta: "Book a free call", featured: true },
-      { tag: "Private data", name: "On-premise", text: "For sensitive data that must stay in your building.", price: "[CUSTOM QUOTE]", sub: "Based on scope", items: ["Installed on your own server", "Open-source AI models", "No data leaves your network", "Staff training"], cta: "Talk to me", featured: false },
+      { name: "Pilot", text: "Prove the value on one task before a full rollout.", price: "[YOUR PRICE]", sub: "One-time", items: ["One solution, one data source", "Working prototype on your sample data", "Results review meeting"], cta: "Start a pilot", featured: false },
+      { name: "Business", text: "A full assistant connected to your channels and systems.", price: "[YOUR PRICE] + [YOUR PRICE]/mo", sub: "Setup plus monthly", items: ["WhatsApp, email, website or database integration", "Hosting, AI usage and monitoring", "Monthly improvements", "Support in Arabic and English"], cta: "Book a free call", featured: true },
+      { name: "On-premise", text: "For sensitive data that must stay in your building.", price: "[CUSTOM QUOTE]", sub: "Based on scope", items: ["Installed on your own server", "Open-source AI models", "No data leaves your network", "Staff training"], cta: "Talk to me", featured: false },
     ],
     faqTitle: "Asked often.",
     faq: [
@@ -299,7 +299,7 @@ export const en = {
 
   contact: {
     title: ["Let's talk."],
-    text: "Tell me which job takes your team the most time. I'll tell you honestly whether AI can help, and what it would take.",
+    text: "Tell me which job takes your team the most time. I'll tell you whether AI can help, and what it would take.",
     note: "Free 30-minute call. No obligation.",
     ways: [
       { k: "WhatsApp", v: WHATSAPP_DISPLAY },
