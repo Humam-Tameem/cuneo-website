@@ -1062,7 +1062,16 @@ main:focus { outline: none; }
   .close__inner,
   .contact { grid-template-columns: minmax(0, 1fr); }
   .split__head { position: static; }
-  .hero-field { inset-inline: -30%; bottom: -10%; height: 72%; }
+  /* Phones and tablets: the hero is as tall as its text plus a band for the dome. */
+  .hero { --hero-band: clamp(240px, 55vw, 420px); min-height: 0; }
+  .hero__inner { padding-bottom: var(--hero-band); }
+  .hero-field {
+    inset-inline: -30%;
+    bottom: -60px;
+    height: calc(2 * var(--hero-band) + 40px);
+    -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 98%);
+    mask-image: linear-gradient(to bottom, #000 78%, transparent 98%);
+  }
   .caps { grid-template-columns: minmax(0, 1fr); }
   .benefits { grid-template-columns: 1fr 1fr; }
   .flow,
